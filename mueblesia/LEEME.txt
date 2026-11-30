@@ -1,0 +1,21 @@
+MueblesIA - guia rapida
+=======================
+ENCENDER:  doble clic en INICIAR.bat  (la primera vez instala todo; necesita Python 3.11+ con "Add to PATH").
+Se abre el navegador en http://localhost:8000. Desde el celular (mismo WiFi): http://IP-DE-TU-PC:8000
+APAGAR: cierra la ventana negra.  Si Windows pregunta por el Firewall, permite solo "Redes privadas".
+
+PASOS
+1. Proyectos: crea o abre un proyecto (el programa recuerda el ultimo abierto).
+2. Diseno: genera el mueble por medidas y editalo en el 3D: toca una pieza y usa los deslizadores (tamano y posicion).
+   Flechas del teclado mueven la pieza; Shift = x10. Detecta choques y revisa con IA.
+3. Material: TU asignas las planchas nuevas y los retazos que usara este proyecto (medidas reales de tu tienda).
+4. Resultados: cortes (primero tus retazos, luego planchas nuevas, sobrante agrupado), compras, herrajes, guia de perforado.
+Puedes ir y volver entre pasos sin perder nada. Inventario guarda tus planchas y retazos; "Confirmar fabricacion"
+descuenta lo usado y guarda los sobrantes.
+
+NOTAS
+- Datos en data/muebles.db (copia con "Respaldar base de datos" -> data/respaldos).
+- Los retazos con forma de L se ingresan como dos rectangulos.
+- Medidas de sobrantes y secuencia de cortes son aproximadas: mide antes de cortar.
+- Reglas de herrajes = punto de partida. Validalas.
+- Pruebas: .venv\Scripts\python -m pytest -q tests

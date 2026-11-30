@@ -1,0 +1,6 @@
+ACTUALIZACION 5 - Planos compactos, bonitos y con vista explotada
+===============================================================
+INSTALAR (tus datos no se tocan):
+1. Cierra el programa (ventana negra).
+2. Copia la carpeta "app" de este ZIP encima de la tuya (Si a todo). Solo cambia un archivo: app/static/planos.js
+3. Ejecuta INICIAR.bat y recarga el navegador con Ctrl+F5.

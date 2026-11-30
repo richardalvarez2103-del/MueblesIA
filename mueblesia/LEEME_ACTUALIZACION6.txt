@@ -1,0 +1,4 @@
+ACTUALIZACION 6 - Vista explotada sin superposiciones raras
+=========================================================
+INSTALAR: cierra el programa, copia la carpeta "app" de este ZIP encima de la tuya (solo cambia app/static/planos.js),
+ejecuta INICIAR.bat y recarga con Ctrl+F5.

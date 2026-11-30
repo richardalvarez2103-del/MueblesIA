@@ -1,0 +1,79 @@
+[
+ {
+  "type": "confirmat",
+  "name": "Confirmat 7x50 (EJEMPLO, edita)",
+  "length_mm": 50,
+  "diameter_mm": 7,
+  "pack_qty": 100
+ },
+ {
+  "type": "confirmat",
+  "name": "Confirmat 7x60 (EJEMPLO, edita)",
+  "length_mm": 60,
+  "diameter_mm": 7,
+  "pack_qty": 100
+ },
+ {
+  "type": "minifix",
+  "name": "Minifix 15 mm tuerca+perno (EJEMPLO, edita)",
+  "length_mm": null,
+  "diameter_mm": 15,
+  "pack_qty": 50
+ },
+ {
+  "type": "tarugo",
+  "name": "Tarugo 8x30 (EJEMPLO, edita)",
+  "length_mm": 30,
+  "diameter_mm": 8,
+  "pack_qty": 100
+ },
+ {
+  "type": "tornillo_oculto",
+  "name": "Tornillo oculto / de bolsillo (EJEMPLO, edita)",
+  "length_mm": null,
+  "diameter_mm": null,
+  "pack_qty": 100
+ },
+ {
+  "type": "perno_anclaje",
+  "name": "Perno de anclaje + tuerca (EJEMPLO, edita)",
+  "length_mm": null,
+  "diameter_mm": null,
+  "pack_qty": 50
+ },
+ {
+  "type": "bisagra",
+  "name": "Bisagra cazoleta 35 mm (EJEMPLO, edita)",
+  "length_mm": null,
+  "diameter_mm": 35,
+  "pack_qty": 1
+ },
+ {
+  "type": "corredera",
+  "name": "Corredera telescopica 400 mm, par (EJEMPLO, edita)",
+  "length_mm": 400,
+  "diameter_mm": null,
+  "pack_qty": 1
+ },
+ {
+  "type": "soporte_repisa",
+  "name": "Soporte de repisa 5 mm (EJEMPLO, edita)",
+  "length_mm": null,
+  "diameter_mm": 5,
+  "pack_qty": 4
+ },
+ {
+  "type": "tornillo_fondo",
+  "name": "Tornillo aglomerado 4x16 (EJEMPLO, edita)",
+  "length_mm": 16,
+  "diameter_mm": 4,
+  "pack_qty": 100
+ },
+ {
+  "type": "tirador",
+  "name": "Tirador (EJEMPLO, edita)",
+  "length_mm": null,
+  "diameter_mm": null,
+  "pack_qty": 1
+ }
+]
